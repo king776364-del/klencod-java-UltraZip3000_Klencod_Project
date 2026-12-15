@@ -1,0 +1,1 @@
+-keep class com.alhatami.ultrazip3000.** { *; }

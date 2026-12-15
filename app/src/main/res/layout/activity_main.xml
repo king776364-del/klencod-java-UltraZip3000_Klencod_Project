@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="12dp">
+
+            <ImageView
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:src="@mipmap/ic_launcher"
+                android:contentDescription="@string/app_name" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:text="ضاغط الملفات الفائق 3000x ZIP"
+                android:textColor="#FFFFFF"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnPickFile"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:backgroundTint="#1F6FEB"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:text="1. اختيار ملف واحد للضغط"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvSelectedFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#161B22"
+            android:padding="12dp"
+            android:text="لم يتم اختيار أي ملف بعد"
+            android:textColor="#58A6FF"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عدد مرات الضغط المتتالية (الافتراضي 3000 ضغطة):"
+            android:textColor="#C9D1D9"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etPassesCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3000"
+            android:textColor="#FFFFFF"
+            android:inputType="number"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="مجلد حفظ الملف المضغوط:"
+            android:textColor="#C9D1D9"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etOutputDir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:inputType="text"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnStartCompress"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:backgroundTint="#238636"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:text="2. بدء الضغط (3000 ضغطة ZIP)"
+            android:layout_marginBottom="12dp" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الحالة: في انتظار اختيار الملف"
+            android:textColor="#FFD54F"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSizeStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#161B22"
+            android:padding="10dp"
+            android:text="إحصائيات تقليص الحجم ستظهر هنا"
+            android:textColor="#E6EDF3"
+            android:textSize="13sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="#090C10"
+            android:padding="10dp"
+            android:textColor="#7EE787"
+            android:textSize="12sp"
+            android:scrollbars="vertical"
+            android:textIsSelectable="true" />
+
+    </LinearLayout>
+</ScrollView>
